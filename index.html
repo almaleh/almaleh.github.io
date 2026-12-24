@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-147909769-1"></script>
     <script>
@@ -15,273 +17,141 @@
 
     <title>Besher Al Maleh &mdash; iOS Engineer</title>
     <meta name="description" content="Besher Al Maleh, a self-taught iOS Engineer based in the Bay Area. Explore my portfolio featuring projects like 'Draw with Math' and 'Fireworks'.">
-    <meta name="keywords"
-        content="HTML,CSS,XML,JavaScript, iOS, macOS, Cocoa Touch, iPhone, iPad, development, Swift, Objective-C, Montreal, Canada, San Francisco, California">
-    <meta name="author" content="Besher Al Maleh" charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="index.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
-        integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <meta name="author" content="Besher Al Maleh">
+    <link rel="canonical" href="https://www.besher.ca/">
+    <link rel="stylesheet" href="index.css">
     <link rel="icon" type="image/png" href="images/favicon.png">
-
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
-
 </head>
 
-
 <body>
+    <nav id="navbar" aria-label="Main">
+        <a href="#welcome-section">Welcome</a>
+        <a href="#portfolio-title">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <section id="welcome-section">
-
-        <div id="navbar-container">
-            <nav id="navbar">
-                <ul>
-                    <a href="#">
-                        <li>Welcome</li>
-                    </a>
-                    <a href="#portfolio-title">
-                        <li>Portfolio</li>
-                    </a>
-                    <a href="#contact">
-                        <li>Contact</li>
-                    </a>
-                </ul>
-            </nav>
-        </div>
-
-        <div id="background-container"></div>
-
+    <header id="welcome-section">
         <h1>Besher Al Maleh</h1>
-        <h3>iOS Engineer</h3>
-        <div>
-
-            <a href="https://www.linkedin.com/in/besher-al-maleh/" target="_blank"><i class="fab fa-linkedin icon">
-                </i></a>
-            <a href="https://github.com/almaleh" target="_blank"><i class="fab fa-github icon">
-                </i></a>
-            <a href="https://twitter.com/BesherMaleh" target="_blank"><i class="fab fa-twitter icon"> </i></a>
-            <a href="https://medium.com/@almalehdev" target="_blank"><i class="fab fa-medium icon"> </i></a>
-
-
+        <p>iOS Engineer</p>
+        <div class="profiles">
+            <a href="https://www.linkedin.com/in/besher-al-maleh/" target="_blank" rel="noopener">
+                <img src="images/fontawesome/linkedin.svg" width="48" height="48" alt="LinkedIn">
+            </a>
+            <a href="https://github.com/almaleh" target="_blank" rel="noopener">
+                <img src="images/fontawesome/github.svg" width="48" height="48" alt="GitHub">
+            </a>
+            <a href="https://twitter.com/BesherMaleh" target="_blank" rel="noopener">
+                <img src="images/fontawesome/twitter.svg" width="48" height="48" alt="Twitter">
+            </a>
+            <a href="https://medium.com/@almalehdev" target="_blank" rel="noopener">
+                <img src="images/fontawesome/medium.svg" width="48" height="48" alt="Medium">
+            </a>
         </div>
-    </section>
+    </header>
 
-    <div>
-        <header>
-            <h1 id="portfolio-title">
-                Porftolio
-            </h1>
-        </header>
-        <section id="projects">
-
-            <div class="project-tile">
-
-                <a href="https://www.fireworksapp.xyz" target="_blank">
-                    <h2 class="project-title">
-                        <p>Fireworks - Particle Editor for macOS</p>
-                    </h2>
-
-                    <img class="project-image less-round" src="images/fireworks1.png" alt="Fireworks Editor">
-                    <img class="project-image less-round" src="images/fireworks2.png" alt="Fireworks Editor">
+    <main>
+        <h2 id="portfolio-title">Portfolio</h2>
+        <div id="projects">
+            <article class="project-tile">
+                <h3><a href="https://www.fireworksapp.xyz" target="_blank" rel="noopener">Fireworks – Particle Editor for macOS</a></h3>
+                <a class="screenshots" href="https://www.fireworksapp.xyz" target="_blank" rel="noopener">
+                    <img src="images/fireworks1.png" width="616" height="364" loading="lazy" alt="Fireworks particle effect editor">
+                    <img src="images/fireworks2.png" width="621" height="349" loading="lazy" alt="Particle effect preview in Fireworks">
                 </a>
-                <p class="project-description">Fireworks is a visual editor for CAEmitter particle effects. It generates
-                    native Swift code in real-time that you can use in your iOS or macOS project without third-party
-                    libraries or dependencies. </p>
+                <p>Fireworks is a visual editor for CAEmitter particle effects. It generates native Swift code
+                    in real time for iOS and macOS projects, with no third-party dependencies.</p>
+                <p>Featured in Hacking with Swift’s
+                    <a href="https://www.hackingwithswift.com/articles/214/essential-apps-for-ios-developers" target="_blank" rel="noopener">8 Essential Apps for iOS Developers</a>
+                    and <a href="https://iosdevweekly.com/issues/422" target="_blank" rel="noopener">iOS Dev Weekly issue 422</a>.</p>
+                <a class="project-button" href="https://www.fireworksapp.xyz" target="_blank" rel="noopener">Explore Fireworks</a>
+            </article>
 
-                <p class="project-description">Featured in Hacking with Swift's
-                    <a href="https://www.hackingwithswift.com/articles/214/essential-apps-for-ios-developers"
-                        target="_blank" class="blog-link">
-                        8 Essential Apps for iOS Developers</a> article and
-                    <a href="https://iosdevweekly.com/issues/422" target="_blank" class="blog-link">
-                        iOS Dev Weekly issue 422.</a>
-                </p>
-
-                <button onclick="window.open('https://www.fireworksapp.xyz', '_blank')" target="_blank"
-                    class="project-button button" type="button">
-                    <p>Learn More</p>
-                </button>
-            </div>
-
-
-            <div class="project-tile">
-
-                <a href="https://itunes.apple.com/us/app/draw-with-math/id1447996733?mt=8" target="_blank">
-                    <h2 class="project-title">
-                        <p>Draw with Math</p>
-                    </h2>
-
-                    <img class="project-image" src="images/draw-with-math.jpg" alt="Draw with Math Image">
+            <article class="project-tile">
+                <h3><a href="https://apps.apple.com/us/app/draw-with-math/id1447996733" target="_blank" rel="noopener">Draw with Math</a></h3>
+                <a class="screenshots" href="https://apps.apple.com/us/app/draw-with-math/id1447996733" target="_blank" rel="noopener">
+                    <img src="images/draw-with-math.jpg" width="300" height="533" loading="lazy" alt="Handwritten answer to an addition problem in Draw with Math">
                 </a>
-                <p class="project-description">
-                <p>Practice your math skills while playing with friends and family. The game lets you compete to
-                    solve
-                    math problems by drawing directly on the screen.</p>
+                <p>Race friends and family to solve math problems by drawing answers directly on the screen.</p>
+                <p>I trained a Core ML model on 60,000 handwritten digits to recognize each player’s answers.</p>
+                <a class="store" href="https://apps.apple.com/us/app/draw-with-math/id1447996733" target="_blank" rel="noopener"><img src="images/appstore.png" width="1024" height="343" loading="lazy" alt="Download Draw with Math on the App Store"></a>
+            </article>
 
-                <p>I trained a CoreML model on 60,000 handwritten digits. The game uses this
-                    model to recognize the player's drawing.</p>
-                <br />
-                <button class="appstore-button button" type="button"><a
-                        href="https://itunes.apple.com/us/app/draw-with-math/id1447996733?mt=8" target="_blank"><img
-                            src="images/appstore.png" alt="app store" /></a></button>
-            </div>
-
-
-            <div class="project-tile">
-
-                <a href="https://itunes.apple.com/us/app/instaweather/id1341392811?mt=8" target="_blank">
-                    <h2 class="project-title">
-                        <p>InstaWeather</p>
-                    </h2>
-
-                    <img class="project-image" src="images/instaweather.jpg" alt="InstaWeather Image">
+            <article class="project-tile">
+                <h3><a href="https://apps.apple.com/us/app/instantweather-local-forecast/id1341392811" target="_blank" rel="noopener">InstantWeather</a></h3>
+                <a class="screenshots" href="https://apps.apple.com/us/app/instantweather-local-forecast/id1341392811" target="_blank" rel="noopener">
+                    <img src="images/instaweather.jpg" width="300" height="649" loading="lazy" alt="InstantWeather showing rain and 21°C in Sydney">
                 </a>
-                <p class="project-description">A customizable weather app built in SwiftUI + UIKit for iPhone and iPad
-                    that lets you choose backgrounds for different weather conditions.</p>
+                <p>A weather app built with SwiftUI and UIKit for iPhone and iPad. Choose a different
+                    background for each weather condition.</p>
+                <a class="store" href="https://apps.apple.com/us/app/instantweather-local-forecast/id1341392811" target="_blank" rel="noopener"><img src="images/appstore.png" width="1024" height="343" loading="lazy" alt="Download InstantWeather on the App Store"></a>
+            </article>
 
-                <button class="appstore-button button" type="button"><a
-                        href="https://itunes.apple.com/us/app/instaweather/id1341392811?mt=8" target="_blank"><img
-                            src="images/appstore.png" alt="app store" /></a></button>
-            </div>
-
-
-            <div class="project-tile">
-
-                <a href="https://itunes.apple.com/us/app/find-my-latte/id1435110287?mt=8" target="_blank">
-                    <h2 class="project-title">
-                        <p>Find my Latte</p>
-                    </h2>
-
-                    <img class="project-image" src="images/find-my-latte.jpg" alt="Find my Latte Image">
+            <article class="project-tile">
+                <h3><a href="https://apps.apple.com/us/app/find-my-latte/id1435110287" target="_blank" rel="noopener">Find My Latte</a></h3>
+                <a class="screenshots" href="https://apps.apple.com/us/app/find-my-latte/id1435110287" target="_blank" rel="noopener">
+                    <img src="images/find-my-latte.jpg" width="300" height="649" loading="lazy" alt="Distances to nearby Starbucks locations overlaid on a street view">
                 </a>
-                <p class="project-description">Combines ARKit with CoreLocation to let you find nearby Starbucks coffee
-                    shops using augmented reality, request
-                    directions, share pictures with other users, and much more!</p>
+                <p>Find My Latte uses ARKit and Core Location to show nearby Starbucks locations in augmented
+                    reality. Users can request directions and share photos.</p>
+                <a class="store" href="https://apps.apple.com/us/app/find-my-latte/id1435110287" target="_blank" rel="noopener"><img src="images/appstore.png" width="1024" height="343" loading="lazy" alt="Download Find My Latte on the App Store"></a>
+            </article>
 
-
-                <button class="appstore-button button" type="button"><a
-                        href="https://itunes.apple.com/us/app/find-my-latte/id1435110287?mt=8" target="_blank"><img
-                            src="images/appstore.png" alt="app store" /></a></button>
-            </div>
-
-
-            <div class="project-tile">
-
-                <a href="https://itunes.apple.com/us/app/classic-barjees/id1325227100?mt=8" target="_blank">
-                    <h2 class="project-title">
-                        <p>Classic Barjees for iPad</p>
-                    </h2>
-
-                    <img class="project-image" src="images/barjees1.jpg" alt="Classic Barjees Image">
-
-                    <img class="project-image" src="images/barjees2.jpg" alt="Classic Barjees Image">
+            <article class="project-tile">
+                <h3><a href="https://apps.apple.com/us/app/classic-barjees/id1325227100" target="_blank" rel="noopener">Classic Barjees for iPad</a></h3>
+                <a class="screenshots" href="https://apps.apple.com/us/app/classic-barjees/id1325227100" target="_blank" rel="noopener">
+                    <img src="images/barjees1.jpg" width="643" height="482" loading="lazy" alt="Classic Barjees on iPad">
+                    <img src="images/barjees2.jpg" width="643" height="482" loading="lazy" alt="Classic Barjees gameplay">
                 </a>
-                <p class="project-description">
-                <p>Classic Barjees is based on a traditional middle-eastern board game.
-                </p><br>
-                <p>The game is built in SpriteKit, and it supports both local and online multiplayer. Online play is
-                    handled by GameKit and GameCenter.</p><br>
+                <p>Classic Barjees brings a traditional Middle Eastern board game to iPad.</p>
+                <p>I built the game with SpriteKit. Players can compete locally or online through GameKit
+                    and Game Center.</p>
+                <a class="store" href="https://apps.apple.com/us/app/classic-barjees/id1325227100" target="_blank" rel="noopener"><img src="images/appstore.png" width="1024" height="343" loading="lazy" alt="Download Classic Barjees for iPad on the App Store"></a>
+            </article>
 
-                <button class="appstore-button button" type="button"><a
-                        href="https://itunes.apple.com/us/app/classic-barjees/id1325227100?mt=8" target="_blank"><img
-                            src="images/appstore.png" alt="app store" /></a></button>
-
-
-            </div>
-
-            <div class="project-tile">
-
-                <a href="https://github.com/almaleh/Quick-Ticker" target="_blank">
-                    <h2 class="project-title">
-                        <p>QuickTicker Library</p>
-                    </h2>
-
-                    <img class="project-image" src="images/quickticker.png" alt="QuickTicker Image">
+            <article class="project-tile">
+                <h3><a href="https://github.com/almaleh/Quick-Ticker" target="_blank" rel="noopener">QuickTicker Library</a></h3>
+                <a class="screenshots" href="https://github.com/almaleh/Quick-Ticker" target="_blank" rel="noopener">
+                    <img src="images/quickticker.png" width="1051" height="356" loading="lazy" alt="QuickTicker animation example">
                 </a>
-                <p class="project-description">
-                <p>QuickTicker is a Swift library that lets you create simple ticker animations using one line of
-                    code.
-                </p>
-                <p>It features simple syntax that's similar to UIView's animate methods
-                </p>
-
-                <ul class="project-description-list">
-                    <li>Works with text mixed in with numbers in the same label</li>
-                    <li>Works on both UILabels and UITextFields,</li>
-                    <li>Completion handler support</li>
-                    <li>Animation curves and decimal points for the label</li>
-                    <li>Memory safe</li>
-                    <li>Unit tested </li>
+                <p>QuickTicker is a Swift library for creating ticker animations with one line of code.
+                    Its syntax follows UIView’s animation methods.</p>
+                <ul>
+                    <li>Mix text and numbers in UILabel and UITextField</li>
+                    <li>Customize animation curves and decimal places</li>
+                    <li>Run a completion handler when the animation ends</li>
+                    <li>Memory safe and unit tested</li>
                 </ul>
-                <a class="blog-link"
-                    href="https://medium.com/@almalehdev/how-i-built-my-first-open-source-library-97d8bb2cc254"
-                    target="_blank">Read more about it on Medium. <i class="fab fa-medium"> </i></a>
+                <p><a href="https://medium.com/@almalehdev/how-i-built-my-first-open-source-library-97d8bb2cc254" target="_blank" rel="noopener">How I built my first open-source library</a></p>
+                <a class="project-button" href="https://github.com/almaleh/Quick-Ticker" target="_blank" rel="noopener">View on GitHub</a>
+            </article>
 
-                <button onclick="window.open('https://github.com/almaleh/Quick-Ticker', '_blank')" target="_blank"
-                    class="project-button button" type="button">
-                    <p>Learn More</p>
-                </button>
-            </div>
-
-            <div class="project-tile">
-
-                <a href="https://github.com/almaleh/LionSearch" target="_blank">
-                    <h2 class="project-title">
-                        <p>Lion Search for macOS</p>
-                    </h2>
-
-                    <img class="project-image" src="images/lion-search.png" alt="LionSearch Image">
+            <article class="project-tile">
+                <h3><a href="https://github.com/almaleh/LionSearch" target="_blank" rel="noopener">Lion Search for macOS</a></h3>
+                <a class="screenshots" href="https://github.com/almaleh/LionSearch" target="_blank" rel="noopener">
+                    <img src="images/lion-search.png" width="900" height="1227" loading="lazy" alt="Lion Search directory lookup interface">
                 </a>
-                <p class="project-description">
-                <p>My first Swift app. I built it for a previous job as an IT support analyst. It is a macOS app
-                    that fetches user data from the
-                    Active
-                    Directory within a corporate environment. </p>
-                <p>
-                    The app executes a Shell script to pull the data (dscl localhost -read), and then it filters the
-                    results using regular expressions to present valuable information to the user
-                </p>
-                <p>
-                    <br />
-                    <a class="blog-link" href="https://medium.com/@almalehdev/my-first-swift-project-c44d22ac2a29"
-                        target="_blank">Read more about it on Medium. <i class="fab fa-medium">
-                        </i></a>
-                </p>
-
-                <button onclick="window.open('https://github.com/almaleh/LionSearch', '_blank')" target="_blank"
-                    class="project-button button" type="button">
-                    <p>Learn More</p>
-                </button>
-            </div>
-
-        </section>
-    </div>
-
-
-    <section id="contact">
-        <div>
-            <a href="https://www.linkedin.com/in/besher-al-maleh/" target="_blank">LinkedIn</a>
-            <a href="https://github.com/almaleh" target="_blank">Github</a>
-            <a href="https://medium.com/@almalehdev" target="_blank">Medium</a>
-            <a href="https://twitter.com/BesherMaleh" target="_blank">Twitter</a>
-            <a href="https://www.freecodecamp.org/fcc493a730d-d044-4e75-9adc-112333534b54"
-                target="_blank">freeCodeCamp</a>
+                <p>I built my first Swift app while working as an IT support analyst. It retrieves user
+                    information from Active Directory on macOS.</p>
+                <p>A shell script runs <code>dscl localhost -read</code> to fetch the data. The app uses
+                    regular expressions to filter the results.</p>
+                <p><a href="https://medium.com/@almalehdev/my-first-swift-project-c44d22ac2a29" target="_blank" rel="noopener">My first Swift project on Medium</a></p>
+                <a class="project-button" href="https://github.com/almaleh/LionSearch" target="_blank" rel="noopener">View on GitHub</a>
+            </article>
         </div>
-    </section>
+    </main>
 
-    <section id="bottom-background">
-        <a href="https://www.besher.ca">
-            <p id="copyright-year">© 2020 Besher Al Maleh. All rights reserved.</p>
-        </a>
-    </section>
-
+    <footer id="contact">
+        <nav aria-label="Contact">
+            <a href="https://www.linkedin.com/in/besher-al-maleh/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/almaleh" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://twitter.com/BesherMaleh" target="_blank" rel="noopener">Twitter</a>
+            <a href="https://medium.com/@almalehdev" target="_blank" rel="noopener">Medium</a>
+            <a href="https://www.freecodecamp.org/fcc493a730d-d044-4e75-9adc-112333534b54" target="_blank" rel="noopener">freeCodeCamp</a>
+        </nav>
+        <p>© <span id="year">2026</span> Besher Al Maleh. All rights reserved.</p>
+    </footer>
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            var currentYear = new Date().getFullYear();
-            var copyrightText = '© ' + currentYear + ' Besher Al Maleh. All rights reserved.';
-            document.getElementById('copyright-year').textContent = copyrightText;
-        });
+        document.getElementById('year').textContent = new Date().getFullYear();
     </script>
-
 </body>
-
-
 </html>

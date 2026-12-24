@@ -1,372 +1,209 @@
-html {
-    background: linear-gradient(to bottom right, rgb(255, 255, 255), rgb(191, 191, 191));
-    background-attachment: fixed;
-    cursor: default;
-    scroll-behavior: smooth;
-}
-
 * {
+    box-sizing: border-box;
     margin: 0;
-    padding: 0;
 }
 
-a {
-    text-decoration: none;
-    color: black;
+html {
+    --nav-height: 4rem;
+    scroll-padding-top: var(--nav-height);
 }
 
 body {
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: 'Trebuchet MS', 'Lucida Grande', Arial, sans-serif;
+    color: #222;
     text-align: center;
-    overflow-x: hidden;
+    background: linear-gradient(135deg, white, #ccc);
 }
 
-.button:focus {
-    outline: 0 !important;
-  }
+a {
+    color: inherit;
+    text-decoration: none;
+    text-underline-offset: .2em;
+}
 
-#welcome-section {
-    color: white;
-    height: 100vh;
+a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+nav {
     display: flex;
-    flex-flow: column nowrap;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    gap: clamp(.75rem, 5vw, 4rem);
 }
 
-#navbar-container {
-    z-index: 99;
-    position: fixed;
-    top: 0;
-    background: white;
-    height: auto;
-    width: 100%;
-    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+nav a {
+    padding-block: .8rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
 }
 
 #navbar {
-    padding: 20px;
-    font-size: 20pt;
-    width: 100%;
-    margin: auto;
-    background: white;
-}
-
-#navbar ul {
-    text-align: right;
-    list-style: none;
-}
-
-#navbar ul a:hover {
-    opacity: 0.5;
-} 
-
-#navbar li {
-    display: inline-block;
-    margin-left: 50px;
-    margin-right: 50px;
-}
-
-#navbar a {
-    color: black;
-    text-decoration: none;
-}
-
-#welcome-section h1 {
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    letter-spacing: 5pt;
-    font-size: calc(30px + 7vmin);
-    margin-bottom: 25px;
-}
-
-#welcome-section h3 {
-    margin-top: 0;
-    font-size: calc(10px + 4vmin);
-}
-
-#background-container {
-    position: absolute;
-    z-index: -1;
-    height: 100vh;
-    width: 100vw;
-    overflow-x: hidden;
-    float: left;
-}
-
-#background-container::before {
-    content: "";
-    position: absolute;
+    position: sticky;
     top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url(images/background-macbook.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-color: dimgray;
-    background-position: center center;
-    filter: grayscale(10%) brightness(35%);
+    z-index: 1;
+    height: var(--nav-height);
+    background: white;
+    box-shadow: 0 3px 10px #0002;
+    font-size: clamp(1rem, 3vw, 1.4rem);
 }
 
-#title-background {
-    position: static;
-    top: 0px;
-    left: 0px;
-    overflow-x: hidden;
-    width: auto;
-    height: 100%;
-    filter: grayscale(10%) brightness(35%);
-}
-
-.icon {
-    font-size: calc(10px + 5vmin);
-    margin-top: 30px;
-    margin-right: 20px;
-    margin-left: 20px;
-    color: white;
-    transition: all 0.12s ease-out;
-}
-
-.icon:hover {
-    transform: scale(1.15, 1.15);
-}
-
-#portfolio-title {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: auto;
-    height: 200px;
-    color: rgb(57, 57, 57);
-    font-size: calc(15px + 5vmin);
-}
-
-#projects {
-    margin: 100px; 
-    margin-top: 10px; 
+#welcome-section {
+    min-height: calc(100vh - var(--nav-height));
+    min-height: calc(100svh - var(--nav-height));
+    padding: 2rem 1rem;
     display: grid;
-    grid-gap: 100px;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    grid-template-rows: repeat(auto-fill, minmax(500px, 1fr));
-}
-
-.project-tile {
-    color: rgb(34, 34, 34);
-    line-height: 26pt;
-    padding: 40px;
-    padding-top: 10px;
-    padding-bottom: 25px;
-    background: rgb(227, 227, 227);
-    border-radius: 7px;
-    box-shadow: 5px 5px 25px rgba(0, 0, 0, 0.12);
-    display: flex;
-    flex-flow: column nowrap;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.project-title {
-    margin-top: 20px;
-    margin-bottom: 20px;
-}
-
-.project-image {
-    margin: 15px;
-    height: auto;
-    width: 240px;
-    min-width: 200px;
-    border-radius: 15px;
-    transition: all .12s ease-out;
-}
-
-.less-round { 
-    border-radius: 5px;
-}
-
-.project-image:hover {
-    transform: scale(1.05, 1.05);
-}
-
-.project-description {
-    margin: auto;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    min-width: 260px;
-}
-
-.project-description-list {
-    text-align: left;
-    margin: auto;
-    margin-top: 25px;
-    width: 240px;
-}
-
-.button {
-    margin-bottom: 20px; 
-}
-
-.appstore-button {
-    border: none;
-    background: none;
-    transition: all .05s ease-out;
-}
-
-.appstore-button:hover {
-    filter: invert(1);
-}
-
-.appstore-button img {
-    width: 180px;
-    height: auto;
-}
-
-.project-button {
-    margin: 20px;
-    border-radius: 6px;
-    width: 180px;
-    height: 55px; 
-    font-size: 15pt;
-    border: none; 
-    cursor: pointer;
-    color: black; 
-    background: white; 
-    transition: all .15s ease-out;
-}
-
-.project-button p {
+    align-content: center;
+    gap: 1.5rem;
+    background: linear-gradient(#000a, #000a), #333 url(images/background-macbook.jpg) center / cover;
+    color: white;
+    font-size: clamp(1.5rem, 5vmin, 3rem);
     font-weight: bold;
 }
 
-.project-button:hover {
-    background: rgb(186, 186, 186);
+h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: .05em;
+    font-size: clamp(2rem, 10vmin, 6rem);
+    text-wrap: balance;
 }
 
-.project-button:active {
+.profiles {
+    display: flex;
+    justify-content: center;
+    gap: clamp(.5rem, 4vw, 2rem);
+}
+
+.profiles a {
+    display: grid;
+    place-items: center;
+    padding: .375rem;
+}
+
+.profiles img {
+    width: clamp(2rem, 6vmin, 3.5rem);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    filter: invert(1);
+}
+
+main {
+    max-width: 86rem;
+    margin: auto;
+    padding: 0 clamp(1rem, 4vw, 3rem) 4rem;
+}
+
+h2 {
+    padding-block: clamp(2rem, 5vw, 4rem);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #393939;
+}
+
+#projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+    gap: clamp(1.5rem, 3vw, 3rem);
+}
+
+.project-tile {
+    padding: clamp(1.25rem, 2.5vw, 2rem);
+    line-height: 1.6;
+    background: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 5px 24px #0001;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    overflow-wrap: anywhere;
+}
+
+h3 {
+    font-size: 1.45rem;
+    line-height: 1.3;
+    text-wrap: balance;
+}
+
+.screenshots {
+    display: grid;
+    justify-items: center;
+    gap: 1rem;
+    max-width: 100%;
+}
+
+.screenshots img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 26rem;
+    border-radius: 8px;
+}
+
+.project-tile ul {
+    padding-left: 1.25rem;
+    text-align: left;
+}
+
+.project-tile p a {
+    color: #0054ac;
+    text-decoration: underline;
+}
+
+.project-tile p a:hover, h3 a:hover {
+    text-decoration: underline;
+    color: #003778;
+}
+
+.store, .project-button {
+    margin-top: auto;
+    width: min(11rem, 100%);
+}
+
+.store img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-button {
+    background: #222;
     color: white;
-    background: rgb(148, 148, 148);
+    padding: .9rem .5rem;
+    font-weight: bold;
+    border-radius: 8px;
 }
 
-.blog-link {
-    color: rgb(0, 123, 255);
-}
-
-.blog-link:hover {
-    opacity: 0.5;
+.project-button:focus-visible {
+    outline-color: #222;
 }
 
 #contact {
-    /* margin-top: 25px; */
-    min-height: 150px;
-    background-color: rgba(77, 77, 77, 0.461);
-}
-
-#contact div {
-    position: relative;
-    top: 60px;
-    height: 100%;
-    width: 70%;
-    margin: auto;
-    display: flex;
-    justify-content: space-between;
-    align-content: center;
-    flex-flow: row nowrap;
-}
-
-#contact a {
-    text-decoration: none;
+    padding: 2rem 1rem;
+    background: #454545;
     color: white;
-    font-size: 20pt;
-    vertical-align: center;
-    display: flex;
-    align-items: center;
 }
 
-#contact a:hover {
-    opacity: 0.7;
+#contact nav {
+    flex-wrap: wrap;
+    row-gap: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1.25rem;
 }
 
-#bottom-background { 
-    background-color: rgba(77, 77, 77, 0.461);
-    overflow-y: hidden;
-    padding-top: 20px; 
-    padding-bottom: 40px; 
-}
-
-#bottom-background p {
-    color: white;  
-    margin-right: 10px; 
-    margin-left: 10px; 
-}
-
-@media screen and (max-width:900px) {
-    #navbar a {
-        font-size: 16pt;
-    }
-    #navbar li {
-        margin-left: 20px;
-    }
-    #contact a {
-        margin-left: 20px;
-        margin-right: 20px;
-        font-size: 16pt;
-    }
-}
-
-@media screen and (max-width:700px) {
-    #navbar {
-        padding-left: 0px;
-        padding-right: 0px;
-    }
-    #contact {
-        min-height: 150px;
-        background-color: rgba(77, 77, 77, 0.461);
-    }
-    #contact div {
-        position: static;
-        margin: auto;
-        display: flex;
-        justify-content: space-between;
-        align-content: center;
-        flex-flow: column nowrap;
-    }
-    #contact a {
-        text-decoration: none;
-        color: white;
-        font-size: 14pt;
-        text-align: center;
-        vertical-align: center;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin-top: 15px;
-        margin-bottom: 15px;
-    }
-}
-
-@media screen and (max-width:470px) {
-    #navbar li {
-        font-size: 14pt;
-        margin-left: 10px;
-        margin-right: 15px;
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
     }
 
-    #projects {
-        margin: 0px; 
-        margin-top: 10px; 
-        display: grid;
-        grid-gap: 40px;
+    .profiles a, .screenshots, .store, .project-button {
+        transition: transform .15s ease-out;
     }
-}
 
-@media screen and (max-width: 400px) {
-    #projects {
-        padding: 10px;
-        padding-top: 10px;
-    }
-}
-
-@media screen and (max-width: 325px) {
-    #projects {
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    .profiles a:hover, .screenshots:hover, .store:hover, .project-button:hover {
+        transform: scale(1.04);
     }
 }
