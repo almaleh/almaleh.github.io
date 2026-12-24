@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 270" fill="none" stroke="#d64020" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2">
+  <defs>
+    <pattern id="shade" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <path d="M0 0V5" stroke-width="2.4"/>
+    </pattern>
+  </defs>
+  <!-- Case and side vents -->
+  <path d="M78 37 154 18Q159 16 168 17L278 31Q285 32 285 40L280 184Q280 191 274 193L213 220 74 193Z"/>
+  <path d="M214 217 220 55 284 35 279 190Z" fill="url(#shade)"/>
+  <path d="M79 37Q72 36 72 45L69 182Q69 191 77 193L205 220Q214 222 214 212L220 61Q220 53 212 52Z"/>
+  <path d="M82 195V204L205 231 268 202V197M205 221V230"/>
+  <path d="M231 65 274 51M231 71 274 57M231 77 274 63M231 83 274 69M231 89 274 75"/>
+  <!-- Curved glass -->
+  <path d="M94 54 198 68Q204 69 203 77L201 149Q201 157 192 155L91 138Q84 137 85 128L87 62Q87 54 94 54Z"/>
+  <path d="M91 134Q86 113 93 73Q95 62 107 64L188 75Q199 77 202 88M97 135Q145 148 192 149" stroke-width="2"/>
+  <path d="M124 91V100M164 97V106M118 112Q137 134 163 120" stroke-width="5"/>
+  <path d="M145 88 139 108 146 109M116 116 122 110"/>
+  <path d="M148 171 194 180" stroke-width="5"/>
+  <path d="M86 162 98 164 98 176 86 174Z" fill="currentColor" style="color:#d64020"/>
+  <!-- Mouse cord -->
+  <path d="M282 155C365 136 348 217 302 207S251 219 268 229"/>
+  <path d="M270 226Q282 220 291 229L312 244Q319 252 305 257Q290 263 280 256L259 241Q251 233 270 226Z"/>
+  <path d="M259 237Q262 244 282 239L295 233M267 228 282 239M278 251Q294 260 312 247" stroke-width="2"/>
+  <path d="M48 201 185 232M98 223 159 237M224 233 240 226" stroke-width="2"/>
+  <path d="M15 71 44 85M43 44 56 68M13 108 40 105M308 79V104M297 92H319M326 63V74M320 69H332"/>
+</svg>
