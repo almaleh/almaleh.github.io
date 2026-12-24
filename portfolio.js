@@ -5,6 +5,7 @@
     const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : systemDark.matches;
     function updateTheme() {
         const dark = isDark();
+        theme.classList.toggle('dark', dark);
         theme.title = dark ? 'Switch to day' : 'Switch to night';
         theme.setAttribute('aria-label', theme.title);
     }
